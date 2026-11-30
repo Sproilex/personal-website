@@ -13,15 +13,13 @@ interface Props {
 }
 
 const {
-    title = "Stiven Ilarraza — Software Engineer",
+    title = "Stiven Ilarraza - Software Engineer",
     description = "Software engineer with over 8 years of experience building products, systems, and digital experiences across the stack.",
     ogImage,
 } = Astro.props;
 
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
-const resolvedOgImage = ogImage
-    ? new URL(ogImage, Astro.site).href
-    : undefined;
+const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).href : undefined;
 ---
 
 <html lang="en">
@@ -31,36 +29,100 @@ const resolvedOgImage = ogImage
             name="viewport"
             content="width=device-width, initial-scale=1"
         />
-        <meta name="description" content={description} />
-        <link rel="canonical" href={canonicalUrl} />
+        <meta
+            name="description"
+            content={description}
+        />
+        <link
+            rel="canonical"
+            href={canonicalUrl}
+        />
 
         <!-- Open Graph -->
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={canonicalUrl} />
-        <meta property="og:title" content={title} />
-        <meta property="og:description" content={description} />
-        <meta property="og:site_name" content="Stiven Ilarraza" />
-        {resolvedOgImage && <meta property="og:image" content={resolvedOgImage} />}
+        <meta
+            property="og:type"
+            content="website"
+        />
+        <meta
+            property="og:url"
+            content={canonicalUrl}
+        />
+        <meta
+            property="og:title"
+            content={title}
+        />
+        <meta
+            property="og:description"
+            content={description}
+        />
+        <meta
+            property="og:site_name"
+            content="Stiven Ilarraza"
+        />
+        {resolvedOgImage && (
+            <meta
+                property="og:image"
+                content={resolvedOgImage}
+            />
+        )}
 
         <!-- Twitter / X -->
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={title} />
-        <meta name="twitter:description" content={description} />
-        {resolvedOgImage && <meta name="twitter:image" content={resolvedOgImage} />}
+        <meta
+            name="twitter:card"
+            content="summary_large_image"
+        />
+        <meta
+            name="twitter:title"
+            content={title}
+        />
+        <meta
+            name="twitter:description"
+            content={description}
+        />
+        {resolvedOgImage && (
+            <meta
+                name="twitter:image"
+                content={resolvedOgImage}
+            />
+        )}
 
-        <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-        <link rel="shortcut icon" href="/favicon.ico" />
-        <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-        <link rel="manifest" href="/site.webmanifest" />
-        <link rel="preload" href="/fonts/space-grotesk-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin />
+        <link
+            rel="icon"
+            type="image/png"
+            href="/favicon-96x96.png"
+            sizes="96x96"
+        />
+        <link
+            rel="icon"
+            type="image/svg+xml"
+            href="/favicon.svg"
+        />
+        <link
+            rel="shortcut icon"
+            href="/favicon.ico"
+        />
+        <link
+            rel="apple-touch-icon"
+            sizes="180x180"
+            href="/apple-touch-icon.png"
+        />
+        <link
+            rel="manifest"
+            href="/site.webmanifest"
+        />
+        <link
+            rel="preload"
+            href="/fonts/space-grotesk-latin-600-normal.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
 
         <title>{title}</title>
         <ClientRouter />
     </head>
 
-    <body
-        class="m-0 h-dvh overflow-hidden bg-bg text-text scrollbar-thin scrollbar-thumb-text-highlight scrollbar-track-surface">
+    <body class="m-0 h-dvh overflow-hidden bg-bg text-text scrollbar-thin scrollbar-thumb-text-highlight scrollbar-track-surface">
         <a
             href="#main-content"
             class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:rounded-lg focus:bg-surface focus:border-2 focus:border-accent focus:text-text focus:outline-none">
@@ -77,8 +139,7 @@ const resolvedOgImage = ogImage
                 class="pointer-events-none absolute z-0"
                 style="left: -50vw; top: -50vh; width: 200vw; height: 200vh;"
                 aria-hidden="true"
-                transition:persist>
-            </div>
+                transition:persist></div>
 
             <StarProjectCard transition:persist />
             <StarHoverHint transition:persist />
@@ -86,8 +147,7 @@ const resolvedOgImage = ogImage
             <!-- BACKGROUND ATMOSPHERE -->
             <div
                 class="pointer-events-none absolute inset-0 z-[1] bg-[radial-gradient(circle_at_70%_50%,color-mix(in_srgb,var(--color-accent)_7%,transparent),transparent_35%)]"
-                aria-hidden="true">
-            </div>
+                aria-hidden="true"></div>
 
             <Navbar />
 
@@ -108,14 +168,15 @@ const resolvedOgImage = ogImage
         />
 
         <script>
-            const load = () => Promise.all([
-                import("../scripts/stars"),
-                import("../scripts/space-pan"),
-            ]);
-            if ('requestIdleCallback' in window) {
+            const load = () =>
+                Promise.all([
+                    import("../scripts/stars"),
+                    import("../scripts/space-pan"),
+                ]);
+            if ("requestIdleCallback" in window) {
                 requestIdleCallback(load);
             } else {
-                window.addEventListener('load', load);
+                window.addEventListener("load", load);
             }
         </script>
     </body>

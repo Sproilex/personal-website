@@ -30,6 +30,9 @@ const {
     outcome,
     impact,
     mockupFile,
+    label_problem,
+    label_outcome,
+    label_impact,
 } = entry.data;
 ---
 
@@ -154,7 +157,7 @@ const {
                 {
                     problem && (
                         <div class="summary-card">
-                            <span class="summary-card-label">Problem</span>
+                            <span class="summary-card-label">{label_problem ?? "Problem"}</span>
                             <p class="text-sm text-text-muted leading-relaxed">
                                 {problem}
                             </p>
@@ -174,7 +177,7 @@ const {
                 {
                     outcome && (
                         <div class="summary-card">
-                            <span class="summary-card-label">Outcome</span>
+                            <span class="summary-card-label">{label_outcome ?? "Outcome"}</span>
                             <p class="text-sm text-text-muted leading-relaxed">
                                 {outcome}
                             </p>
@@ -184,7 +187,7 @@ const {
                 {
                     impact && (
                         <div class="summary-card">
-                            <span class="summary-card-label">Impact</span>
+                            <span class="summary-card-label">{label_impact ?? "Impact"}</span>
                             <p class="text-sm text-text-muted leading-relaxed">
                                 {impact}
                             </p>

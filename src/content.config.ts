@@ -25,6 +25,9 @@ const projects = defineCollection({
         stack: z.string().optional(),
         mockupFile: z.string().optional(),
         liveUrl: z.string().optional(),
+        label_problem: z.string().optional(),
+        label_outcome: z.string().optional(),
+        label_impact: z.string().optional(),
     }),
 });
 
