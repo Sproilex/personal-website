@@ -319,4 +319,21 @@
         background-color: var(--color-surface-2);
         color: var(--color-text-muted);
     }
+
+    /* ---------- project case-study media ---------- */
+    /* Landscape screenshots/video: fill the column width. */
+
+    .project-shot {
+        @apply w-full rounded-lg border border-border !my-0;
+    }
+
+    /* Portrait (mobile) screenshots: fill the column width like .project-shot,
+       but cap the height so a tall 9:16 image doesn't blow out the row and
+       strand the paired text column in empty space. Pair with items-center
+       on the surrounding grid row so leftover space splits evenly instead
+       of collecting below. */
+
+    .project-shot-portrait {
+        @apply w-auto max-h-[70vh] sm:max-h-[32rem] mx-auto rounded-lg border border-border !my-0;
+    }
 }
