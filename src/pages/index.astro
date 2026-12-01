@@ -4,7 +4,7 @@ import Page from "../layouts/page.astro";
 import { homeTransition } from "../transitions";
 
 const featuredProjects = (await getCollection("projects"))
-    .filter((e) => e.data.featuredProject === true)
+    .filter((e) => e.data.featuredProject === true && !e.data.hidden)
     .map((e) => ({
         id: e.id,
         title: e.data.title,

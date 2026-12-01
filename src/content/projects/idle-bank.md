@@ -30,6 +30,7 @@ impact: "Reduced web build from 60 MB to 18 MB, a 70 percent size reduction, ena
 stack: "Unity 6.1 / WebGL / C#"
 liveUrl: "https://play.google.com/store/apps/details?id=com.doublefun.moneyflow&hl=es_US"
 mockupFile: "Idle Bank - Project Mockup.pdf"
+featuredProject: true
 ---
 
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-16 items-center">

@@ -5,7 +5,7 @@ import ProjectCard from "../../components/ProjectCard.astro";
 import { getCollection } from "astro:content";
 import { projectsTransition } from "../../transitions";
 
-const projects = await getCollection("projects");
+const projects = (await getCollection("projects")).filter((p) => !p.data.hidden);
 
 const uniqueCategories = [...new Set(projects.map((p) => p.data.category).filter(Boolean))] as string[];
 const filterOptions = [

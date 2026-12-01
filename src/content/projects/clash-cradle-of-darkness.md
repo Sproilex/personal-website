@@ -29,6 +29,7 @@ label_outcome: "Shipped"
 label_impact: "Campaign"
 stack: "PlayCanvas / JavaScript / WebGL"
 mockupFile: "Clash Cradle of Darkness - Project Mockup.pdf"
+featuredProject: true
 ---
 
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-16 items-start">

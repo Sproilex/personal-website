@@ -25,7 +25,6 @@ stack: "Astro - React - Tailwind - Vercel"
 year: "2026"
 image: "Personal Website - Hero.jpg"
 slug: "personal-website"
-featuredProject: true
 styledTitle: "Personal <br /> <span class='text-text-highlight'>Website</span>"
 team: "Myself"
 problem: "A portfolio needed to prove engineering craft on its own, not just list projects inside a generic template."

@@ -7,7 +7,7 @@ import PdfModal from "../../components/PdfModal.astro";
 import StackModal from "../../components/StackModal.astro";
 
 export async function getStaticPaths() {
-    const projects = await getCollection("projects");
+    const projects = (await getCollection("projects")).filter((p) => !p.data.hidden);
     return projects.map((entry, i) => ({
         params: { project: entry.data.slug ?? entry.id },
         props: { entry, next: projects[(i + 1) % projects.length] },

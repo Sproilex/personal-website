@@ -17,6 +17,7 @@ const projects = defineCollection({
         image: z.string().optional(),
         slug: z.string().optional(),
         featuredProject: z.boolean().optional(),
+        hidden: z.boolean().optional(),
         styledTitle: z.string().optional(),
         team: z.string().optional(),
         problem: z.string().optional(),

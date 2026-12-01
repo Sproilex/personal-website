@@ -27,7 +27,6 @@ stack: "PHP - WordPress - FullCalendar - WooCommerce"
 year: "2024"
 image: "Class Agenda - Hero.jpg"
 slug: "class-agenda"
-featuredProject: true
 styledTitle: "Class <br /> <span class='text-text-highlight'>Agenda</span>"
 team: "Myself"
 problem: "Client had no unified way to schedule classes and handle bookings."

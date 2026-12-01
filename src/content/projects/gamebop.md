@@ -1,5 +1,6 @@
 ---
 title: "Game Catalogue: GAMEBOP"
+hidden: true
 description: "30+ web and mobile games at GAMEBOP, from solo-built multiplayer titles to custom engine contributions and backend platform work."
 role: Senior Game Developer
 type: Contract
