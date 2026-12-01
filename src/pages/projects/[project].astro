@@ -30,6 +30,7 @@ const {
     outcome,
     impact,
     mockupFile,
+    liveUrl,
     label_problem,
     label_outcome,
     label_impact,
@@ -114,16 +115,33 @@ const {
                     </p>
 
                     {
-                        mockupFile && (
-                            <button
-                                data-mockup-trigger
-                                class="btn btn-primary flex items-center gap-2 w-fit">
-                                <Icon
-                                    name="mdi:file-pdf-box"
-                                    class="w-4 h-4"
-                                />
-                                View Mockup
-                            </button>
+                        (mockupFile || liveUrl) && (
+                            <div class="flex items-center gap-4 flex-wrap">
+                                {mockupFile && (
+                                    <button
+                                        data-mockup-trigger
+                                        class="btn btn-primary flex items-center gap-2 w-fit">
+                                        <Icon
+                                            name="mdi:file-pdf-box"
+                                            class="w-4 h-4"
+                                        />
+                                        View Mockup
+                                    </button>
+                                )}
+                                {liveUrl && (
+                                    <a
+                                        href={liveUrl}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        class="btn btn-primary flex items-center gap-2 w-fit">
+                                        <Icon
+                                            name="mdi:open-in-new"
+                                            class="w-4 h-4"
+                                        />
+                                        See Project
+                                    </a>
+                                )}
+                            </div>
                         )
                     }
                 </div>

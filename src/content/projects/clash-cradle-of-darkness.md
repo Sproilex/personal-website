@@ -38,15 +38,17 @@ mockupFile: "Clash Cradle of Darkness - Project Mockup.pdf"
 <p>My job was to build that game from scratch as the sole developer, working alongside a Senior 3D artist and a broader creative team handling art direction, sound and narrative. Two months from start to ship, and the game had to feel like it was actually made in 2002, not like a modern developer trying to fake it.</p>
 </div>
 <div class="flex flex-col gap-3 sm:mt-12">
-<img src="/images/projects/clash-cradle-of-darkness/clash-1.png" alt="Clash Cradle of Darkness gameplay showing the PS2-era environment with rough character movement and camera" class="w-full rounded-lg border border-border !my-0" />
+<div class="w-full aspect-video rounded-lg border border-border overflow-hidden !my-0">
+<iframe src="https://www.youtube.com/embed/0Bvuw9G00L4" title="Clash: Cradle of Darkness gameplay" class="w-full h-full" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
 <p class="text-xs text-text-muted !mb-0">Era-Authentic Feel: rough controls, wall collisions, clipping bugs and camera drift intentionally recreated to feel like a game that was actually made in 2002.</p>
 </div>
 </div>
 
 <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-16 items-start mt-8 sm:mt-16">
 <div class="flex flex-col gap-3 order-2 sm:order-1">
-<img src="/images/projects/clash-cradle-of-darkness/clash-2.png" alt="Clash Cradle of Darkness showing the hand-implemented player controller and camera system in PlayCanvas" class="w-full rounded-lg border border-border !my-0" />
-<p class="text-xs text-text-muted !mb-0">Hand-Implemented in PlayCanvas: no premade frameworks. Every system built by hand, player controller, physics detection, camera rig and game logic from scratch.</p>
+<img src="/images/projects/clash-cradle-of-darkness/clash-2.jpg" alt="Clash Cradle of Darkness player character sprinting down a path toward a burning village at night, with mobile touch controls visible" class="w-full rounded-lg border border-border !my-0" />
+<p class="text-xs text-text-muted !mb-0">Hand-Implemented in PlayCanvas: third-person movement, camera and touch controls built from scratch, running on mobile inside the Clash of Clans app.</p>
 </div>
 <div class="order-1 sm:order-2">
 <h2>Designing the era</h2>
@@ -61,7 +63,7 @@ mockupFile: "Clash Cradle of Darkness - Project Mockup.pdf"
 <p>PlayCanvas is a capable browser-based game engine, but it ships without the premade systems a Unity developer would reach for first. No character controller, no physics-based movement, no ready-made camera rig or interaction framework. Everything in Cradle of Darkness was hand-implemented: the player controller with its intentional input weight and slide, the third-person camera with its era-specific drift and lag, the collision and environment interaction systems, and the gameplay logic that tied it all together. Each system had to match the feel of the era while still being playable enough to work as a campaign experience reaching millions of active players.</p>
 </div>
 <div class="flex flex-col gap-3">
-<img src="/images/projects/clash-cradle-of-darkness/clash-3.png" alt="Clash Cradle of Darkness showing the game systems and environment built in PlayCanvas" class="w-full rounded-lg border border-border !my-0" />
-<p class="text-xs text-text-muted !mb-0">Every gameplay system hand-implemented in PlayCanvas, with no premade framework to rely on.</p>
+<img src="/images/projects/clash-cradle-of-darkness/clash-3.jpg" alt="Clash Cradle of Darkness dialogue scene with the Builder NPC reminiscing about goblins destroying his elixir collector" class="w-full rounded-lg border border-border !my-0" />
+<p class="text-xs text-text-muted !mb-0">Narrative System: hand-built dialogue UI driving character banter and worldbuilding, like the Builder's elixir collector story.</p>
 </div>
 </div>

@@ -28,7 +28,7 @@ problem: "An outdated Unity project, a missing platform integration layer, and a
 outcome: "A modernized and fully integrated build ready for distribution across Famobi's web portal network, with the web bundle reduced from 60 MB to 18 MB."
 impact: "Reduced web build from 60 MB to 18 MB, a 70 percent size reduction, enabling deployment across Famobi's multi-portal ecosystem."
 stack: "Unity 6.1 / WebGL / C#"
-liveUrl: "https://play.google.com/store/apps/details?id=com.doublefun.moneyflow"
+liveUrl: "https://play.google.com/store/apps/details?id=com.doublefun.moneyflow&hl=es_US"
 mockupFile: "Idle Bank - Project Mockup.pdf"
 ---
 
@@ -55,12 +55,24 @@ mockupFile: "Idle Bank - Project Mockup.pdf"
 </div>
 </div>
 
-<div class="mt-8 sm:mt-16">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-16 items-start mt-8 sm:mt-16">
+<div>
 <h2>Wiring the platform</h2>
 <p>Once the foundation was solid, I integrated the Famobi SDK through assembly definitions, connecting it into every required touchpoint in the game: startup initialization for analytics, the IAP flow for purchases inside their portal, ad display and rewarding, leaderboard score submission, and event hooks for the portal session lifecycle. Each connection required navigating the existing game code to find the right integration points without breaking gameplay.</p>
 </div>
+<div class="flex flex-col gap-3 sm:mt-12">
+<img src="/images/projects/idle-bank/idle-bank-3.png" alt="Idle Bank Famobi SDK integration showing analytics, IAP, ads and leaderboard touchpoints wired into the game" class="w-full rounded-lg border border-border !my-0" />
+<p class="text-xs text-text-muted !mb-0">Platform Touchpoints Wired: analytics, IAP, ad display, leaderboard submission, and session lifecycle hooks all connected through the Famobi SDK.</p>
+</div>
+</div>
 
-<div class="mt-8 sm:mt-16">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-8 sm:gap-16 items-start mt-8 sm:mt-16">
+<div class="flex flex-col gap-3 order-2 sm:order-1">
+<img src="/images/projects/idle-bank/idle-bank-4.png" alt="Idle Bank optimization work showing reduced polygon counts, texture compression and audio pipeline improvements" class="w-full rounded-lg border border-border !my-0" />
+<p class="text-xs text-text-muted !mb-0">Optimization Pass: polygon counts, texture compression, and audio pipeline reworked alongside the asset bundle overhaul.</p>
+</div>
+<div class="order-1 sm:order-2">
 <h2>Squeezing the build</h2>
 <p>The optimization work was the most involved part. I audited the entire project to identify where the size and performance problems were coming from. Working with the senior 3D designer, we reduced polygon counts on meshes and rebuilt the texture compression settings across the board. I reworked the audio pipeline to use proper compression formats. The biggest improvement came from the asset bundle system: I redesigned it from a single large bundle into smaller individually loaded bundles organized by map and content type, with async loading so the game streams assets on demand instead of forcing everything upfront. That work alone accounted for most of the reduction from 60 MB down to 18 MB.</p>
+</div>
 </div>
