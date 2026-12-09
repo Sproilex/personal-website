@@ -46,12 +46,12 @@ const featuredProjects = (await getCollection("projects"))
                     products, systems, and digital experiences across the stack.
                 </p>
 
-                <div class="flex justify-between gap-4">
+                <div class="flex flex-col items-center gap-4 lg:flex-row lg:items-stretch lg:justify-between">
                     <a
                         href={whatsappHref}
                         target="_blank"
                         rel="noopener noreferrer"
-                        class="btn btn-primary flex items-center justify-center gap-2">
+                        class="btn btn-primary flex items-center justify-center gap-2 w-full whitespace-nowrap lg:w-auto">
                         <Icon class="w-5 h-5 shrink-0" name="mdi:whatsapp" /> Send
                         me a Message
                     </a>
