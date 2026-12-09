@@ -13,13 +13,47 @@ interface Props {
 }
 
 const {
-    title = "Stiven Ilarraza - Software Engineer",
-    description = "Software engineer with over 8 years of experience building products, systems, and digital experiences across the stack.",
-    ogImage,
+    title = "Stiven Ilarraza - Software Engineer in Cartagena, Murcia",
+    description = "Software engineer based in Cartagena, Murcia, Spain, with over 8 years of experience building products, systems, and digital experiences across the stack. Available for remote work worldwide.",
+    ogImage = "/og-image.png",
 } = Astro.props;
 
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site).href;
-const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).href : undefined;
+const resolvedOgImage = new URL(ogImage, Astro.site).href;
+
+const personSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Stiven Ilarraza",
+    url: "https://stivenilarraza.com",
+    image: resolvedOgImage,
+    jobTitle: "Software Engineer",
+    description:
+        "Software engineer with over 8 years of experience building products, systems, and digital experiences across the stack.",
+    address: {
+        "@type": "PostalAddress",
+        addressLocality: "Cartagena",
+        addressRegion: "Murcia",
+        addressCountry: "ES",
+    },
+    email: "mailto:stivenilarraza@gmail.com",
+    telephone: "+34671879955",
+    sameAs: [
+        "https://www.linkedin.com/in/stiven-ilarraza-7865b8170/",
+        "https://x.com/IlarrazaStiven",
+    ],
+    knowsAbout: [
+        "TypeScript",
+        "Node.js",
+        "React",
+        "API Design",
+        "Domain-Driven Design",
+        "Distributed Systems",
+        "Cloud Architecture",
+        "AI-powered systems",
+    ],
+    knowsLanguage: ["en", "es"],
+};
 ---
 
 <html lang="en">
@@ -35,6 +69,16 @@ const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).href : undefined;
         />
         <link
             rel="canonical"
+            href={canonicalUrl}
+        />
+        <link
+            rel="alternate"
+            hreflang="en"
+            href={canonicalUrl}
+        />
+        <link
+            rel="alternate"
+            hreflang="x-default"
             href={canonicalUrl}
         />
 
@@ -59,12 +103,14 @@ const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).href : undefined;
             property="og:site_name"
             content="Stiven Ilarraza"
         />
-        {resolvedOgImage && (
-            <meta
-                property="og:image"
-                content={resolvedOgImage}
-            />
-        )}
+        <meta
+            property="og:image"
+            content={resolvedOgImage}
+        />
+        <meta
+            property="og:locale"
+            content="en_US"
+        />
 
         <!-- Twitter / X -->
         <meta
@@ -79,12 +125,14 @@ const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).href : undefined;
             name="twitter:description"
             content={description}
         />
-        {resolvedOgImage && (
-            <meta
-                name="twitter:image"
-                content={resolvedOgImage}
-            />
-        )}
+        <meta
+            name="twitter:image"
+            content={resolvedOgImage}
+        />
+        <meta
+            name="twitter:site"
+            content="@IlarrazaStiven"
+        />
 
         <link
             rel="icon"
@@ -119,6 +167,10 @@ const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).href : undefined;
         />
 
         <title>{title}</title>
+        <script
+            type="application/ld+json"
+            set:html={JSON.stringify(personSchema)}
+        />
         <ClientRouter />
     </head>
 
@@ -163,7 +215,7 @@ const resolvedOgImage = ogImage ? new URL(ogImage, Astro.site).href : undefined;
             title="Resume"
             src="/Resume_StivenIlarraza.pdf"
             downloadHref="/Resume_StivenIlarraza.pdf"
-            shareTitle="Stiven Ilarraza — Resume"
+            shareTitle="Stiven Ilarraza - Resume"
             triggerAttribute="resume-trigger"
         />
 

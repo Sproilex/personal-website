@@ -25,13 +25,13 @@ const {
     data-category={category?.toLowerCase()}>
     <a
         href={caseStudyUrl}
-        aria-label={`${title} — case study`}
+        aria-label={`${title} - case study`}
         class="relative h-fit shrink-0 bg-bg-secondary overflow-hidden">
         {
             image && (
                 <img
                     src={`/images/${image}`}
-                    alt=""
+                    alt={`${title} - project screenshot`}
                     class="w-full w-full object-cover object-top"
                 />
             )
@@ -75,7 +75,7 @@ const {
 
         <a
             href={caseStudyUrl}
-            aria-label={`${title} — case study`}
+            aria-label={`${title} - case study`}
             tabindex="-1"
             aria-hidden="true"
             class="flex items-center gap-2 text-sm font-display tracking-widest uppercase text-text-highlight hover:scale-105 transition-all mt-auto pt-2">
