@@ -1,7 +1,12 @@
 ---
 import { getCollection } from "astro:content";
+import { Icon } from "astro-icon/components";
 import Page from "../layouts/page.astro";
 import { homeTransition } from "../transitions";
+
+const whatsappNumber = "34671879955";
+const whatsappMessage = "Hi I'm interested in your services. I need ...";
+const whatsappHref = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
 const featuredProjects = (await getCollection("projects"))
     .filter((e) => e.data.featuredProject === true && !e.data.hidden)
@@ -42,7 +47,14 @@ const featuredProjects = (await getCollection("projects"))
                 </p>
 
                 <div class="flex justify-between gap-4">
-                    <a href="/contact" class="btn btn-primary"> Get in Touch </a>
+                    <a
+                        href={whatsappHref}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="btn btn-primary flex items-center justify-center gap-2">
+                        <Icon class="w-5 h-5 shrink-0" name="mdi:whatsapp" /> Send
+                        me a Message
+                    </a>
 
                     <a href="/projects" class="btn"> See Projects </a>
                 </div>
